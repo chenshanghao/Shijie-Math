@@ -38,14 +38,7 @@
 
 学习记录通过 `localStorage` 保存在当前浏览器中，不会跨设备同步。离线文件和在线站点的记录相互独立。清除站点数据会删除相应记录。
 
-## 发布到 GitHub Pages
 
-1. 将解压后的文件上传到仓库根目录，确保 `index.html` 和 `README.md` 在同一层。
-2. 打开仓库的 **Settings → Pages**，在 **Build and deployment** 下选择 **Deploy from a branch**。
-3. 选择存放网站文件的分支（通常是 `main`）和根目录 `/ (root)`，点击 **Save**。
-4. 发布完成后，在 Pages 设置页查看网站地址。
-
-发布前请确认内容适合公开访问。即使仓库是私有的，Pages 网站也可能公开。详见 [GitHub Pages 发布源配置说明](https://docs.github.com/zh/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)。
 
 ## 源码导览
 
